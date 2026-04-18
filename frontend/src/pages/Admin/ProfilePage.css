@@ -1,0 +1,505 @@
+/* Profile page styles */
+
+
+/* Extracted from global.css: profile/security section */
+/* Body Layout */
+.mil-profile__body {
+  display: grid;
+  grid-template-columns: 1fr 380px;
+  gap: 24px;
+}
+
+.mil-profile__main-column {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+/* Main Card */
+.mil-profile__main {
+  background: linear-gradient(145deg, rgba(12, 20, 15, 0.95), rgba(5, 9, 6, 0.95));
+  border: 1px solid rgba(212, 175, 55, 0.35);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+/* Identity Section */
+.mil-profile__identity {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 32px;
+  background: linear-gradient(135deg, #1e3a2f 0%, #0d1f17 100%);
+  border-bottom: 2px solid rgba(212, 175, 55, 0.3);
+  position: relative;
+}
+
+.mil-profile__identity::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(90deg, #d4af37 0%, #f4d03f 50%, #d4af37 100%);
+}
+
+.mil-profile__avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.mil-profile__avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #2d4a3e 0%, #1a2f26 100%);
+  border: 3px solid #d4af37;
+  box-shadow: 
+    0 0 0 4px rgba(212, 175, 55, 0.2),
+    0 8px 32px rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mil-profile__avatar span {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #d4af37;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.mil-profile__avatar img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.mil-profile__avatar-edit {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #d4af37 0%, #b8960c 100%);
+  border: 2px solid #1e3a2f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mil-profile__avatar-edit svg {
+  width: 14px;
+  height: 14px;
+  color: #0d1f17;
+}
+
+.mil-profile__avatar-edit:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.4);
+}
+
+.mil-profile__avatar-remove {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%);
+  border: 2px solid #1e3a2f;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.mil-profile__avatar-remove svg {
+  width: 12px;
+  height: 12px;
+  color: #fff;
+}
+
+.mil-profile__avatar-remove:hover {
+  transform: scale(1.08);
+  box-shadow: 0 4px 15px rgba(185, 28, 28, 0.35);
+}
+
+.mil-profile__identity-info {
+  flex: 1;
+}
+
+.mil-profile__rank-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  background: linear-gradient(135deg, #d4af37 0%, #b8960c 100%);
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+.mil-profile__rank-badge svg {
+  width: 14px;
+  height: 14px;
+  color: #0d1f17;
+}
+
+.mil-profile__rank-badge span {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #0d1f17;
+}
+
+.mil-profile__name {
+  margin: 0 0 8px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333333;
+}
+
+.mil-profile__unit {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.95rem;
+}
+
+.mil-profile__unit svg {
+  width: 16px;
+  height: 16px;
+  color: #d4af37;
+}
+
+/* Fields Section */
+.mil-profile__fields {
+  padding: 24px 32px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.mil-profile__field {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 16px;
+  background: linear-gradient(155deg, rgba(11, 24, 16, 0.85), rgba(7, 12, 9, 0.85));
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  border-radius: 12px;
+  transition: all 0.2s ease;
+}
+
+.mil-profile__field:hover {
+  background: linear-gradient(155deg, rgba(17, 35, 24, 0.95), rgba(8, 16, 11, 0.95));
+  border-color: rgba(212, 175, 55, 0.35);
+}
+
+.mil-profile__field-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.15) 0%, rgba(212, 175, 55, 0.08) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.mil-profile__field-icon svg {
+  width: 18px;
+  height: 18px;
+  color: #d4af37;
+}
+
+.mil-profile__field-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.mil-profile__field-content label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.5);
+  margin-bottom: 6px;
+}
+
+.mil-profile__field-content span {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #333333;
+}
+
+.mil-profile__field-content input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  background: rgba(0, 0, 0, 0.3);
+  color: #333333;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.mil-profile__field-content input:focus {
+  outline: none;
+  border-color: #d4af37;
+  background: rgba(212, 175, 55, 0.1);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+}
+
+/* Actions */
+.mil-profile__actions {
+  display: flex;
+  gap: 12px;
+  padding: 24px 32px;
+  border-top: 1px solid rgba(212, 175, 55, 0.25);
+  background: linear-gradient(140deg, rgba(9, 18, 12, 0.92), rgba(5, 9, 6, 0.92));
+}
+
+.mil-profile__btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  border: none;
+}
+
+.mil-profile__btn svg {
+  width: 18px;
+  height: 18px;
+}
+
+.mil-profile__btn--edit {
+  background: linear-gradient(135deg, #d4af37 0%, #b8960c 100%);
+  color: #0d1f17;
+  box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+}
+
+.mil-profile__btn--edit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(212, 175, 55, 0.4);
+}
+
+.mil-profile__btn--save {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  color: #333333;
+  box-shadow: 0 4px 15px rgba(34, 197, 94, 0.3);
+}
+
+.mil-profile__btn--save:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(34, 197, 94, 0.4);
+}
+
+.mil-profile__btn--cancel {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.mil-profile__btn--cancel:hover {
+  background: rgba(255, 255, 255, 0.12);
+  color: #333333;
+}
+
+
+/* Extracted from global.css: profile header section */
+/* ========================================
+   PROFILE PAGE STYLES
+   ======================================== */
+/* =====================================================
+   MILITARY PROFILE PAGE - Phong c�ch Qu�n s? Chuy�n nghi?p
+   ===================================================== */
+.mil-profile {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+/* Header */
+.mil-profile__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 24px 30px;
+  margin-bottom: 26px;
+  border-radius: 18px;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  background: linear-gradient(135deg, #1e3a2f 0%, #0d1f17 100%);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.05), 0 8px 18px rgba(0, 0, 0, 0.45);
+  position: relative;
+  overflow: hidden;
+}
+
+.mil-profile__header::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  border-radius: 18px 18px 0 0;
+  background: linear-gradient(90deg, #d4af37 0%, #f4d03f 50%, #d4af37 100%);
+  pointer-events: none;
+}
+
+.mil-profile__header-content {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+.mil-profile__header-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, rgba(212, 175, 55, 0.2) 0%, rgba(212, 175, 55, 0.1) 100%);
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mil-profile__header-icon svg {
+  width: 26px;
+  height: 26px;
+  color: #d4af37;
+}
+
+.mil-profile__header-text h1 {
+  margin: 0 0 4px;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #333333;
+  letter-spacing: 0.02em;
+}
+
+.mil-profile__header-text p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.mil-profile__header-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  background: rgba(74, 222, 128, 0.1);
+  border: 1px solid rgba(74, 222, 128, 0.3);
+  border-radius: 50px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #4ade80;
+}
+
+.mil-profile__status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 12px rgba(74, 222, 128, 0.6);
+  animation: statusPulse 2s ease-in-out infinite;
+}
+
+@keyframes statusPulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(0.9); }
+}
+
+@media (max-width: 1200px) {
+  .mil-profile__body {
+    grid-template-columns: 1fr;
+  }
+
+  .mil-profile__main-column {
+    gap: 20px;
+  }
+
+  .mil-profile__sidebar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .mil-profile__stats-header {
+    display: none;
+  }
+
+  .mil-profile__stats {
+    grid-column: 1 / -1;
+    flex-direction: row;
+  }
+
+  .mil-profile__stat {
+    flex: 1;
+  }
+
+  .mil-profile__security {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 768px) {
+  .mil-profile__header {
+    flex-direction: column;
+    gap: 16px;
+    text-align: center;
+  }
+
+  .mil-profile__header-content {
+    flex-direction: column;
+  }
+
+  .mil-profile__identity {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .mil-profile__identity-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .mil-profile__unit {
+    justify-content: center;
+  }
+
+  .mil-profile__fields {
+    grid-template-columns: 1fr;
+  }
+
+  .mil-profile__stats {
+    flex-direction: column;
+  }
+
+  .mil-profile__actions {
+    flex-direction: column;
+  }
+
+  .mil-profile__btn {
+    justify-content: center;
+  }
+}
+
+

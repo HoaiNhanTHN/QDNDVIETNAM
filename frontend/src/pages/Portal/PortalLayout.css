@@ -1,0 +1,93 @@
+/* ============================================
+   PORTAL LAYOUT — Dark Military Theme
+   ============================================ */
+
+.portal-shell {
+  --ad-bg: #f5f7f6;
+  --ad-bg-light: #FFFFFF;
+  --ad-bg-card: #FFFFFF;
+  --ad-bg-card-solid: #FFFFFF;
+  --ad-bg-hover: #EDF2EF;
+  --ad-bg-active: #E4ECE6;
+  --ad-border: #E5E7EB;
+  --ad-border-soft: #D0D8D2;
+  --ad-text: #111827;
+  --ad-text-secondary: #374151;
+  --ad-text-muted: #6B7280;
+  --ad-primary: #14532d;
+  --ad-primary-strong: #166534;
+  --ad-primary-light: rgba(20, 83, 45, 0.14);
+  --ad-success: #22c55e;
+  --ad-warning: #F59E0B;
+  --ad-danger: #DC2626;
+  --ad-cyan: #6FAF8F;
+  --ad-cyan-light: rgba(111, 175, 143, 0.18);
+  --ad-success-light: rgba(76, 175, 80, 0.14);
+  --ad-warning-light: rgba(212, 160, 23, 0.18);
+  --ad-danger-light: rgba(198, 40, 40, 0.14);
+  display: grid;
+  grid-template-columns: var(--ad-sidebar-w, 260px) 1fr;
+  grid-template-rows: 64px 1fr;
+  height: 100vh;
+  overflow: hidden;
+  background: var(--ad-bg);
+  --ad-sidebar-w: 260px;
+  --ad-sidebar-cw: 72px;
+  font-family: 'Inter', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--ad-text);
+}
+
+.portal-shell--collapsed {
+  grid-template-columns: var(--ad-sidebar-cw, 72px) 1fr;
+}
+
+.portal-shell *, .portal-shell *::before, .portal-shell *::after {
+  box-sizing: border-box;
+}
+
+.portal-main {
+  grid-column: 2;
+  grid-row: 1 / 3;
+  min-width: 0;
+  display: grid;
+  grid-template-rows: 64px 1fr;
+}
+
+.portal-shell--collapsed .portal-main {
+  grid-column: 2;
+}
+
+.portal-content {
+  min-height: 0;
+  overflow-y: auto;
+  padding: 20px;
+  background: #f5f7f6;
+}
+
+.portal-overlay {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .portal-shell {
+    grid-template-columns: 1fr;
+    grid-template-rows: 64px 1fr;
+  }
+
+  .portal-main {
+    grid-column: 1;
+    grid-row: 1 / 3;
+  }
+
+  .portal-shell--collapsed .portal-main {
+    grid-column: 1;
+  }
+
+  .portal-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 99;
+  }
+}

@@ -1,0 +1,247 @@
+/* Account security section extracted from ProfilePage.css */
+.mil-account-security {
+  margin: 0 32px 28px;
+  padding: 18px;
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(16, 28, 21, 0.95), rgba(7, 12, 9, 0.95));
+}
+
+.mil-account-security--standalone {
+  margin-top: 24px;
+}
+
+.mil-account-security__head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.mil-account-security__head h3 {
+  margin: 0;
+  color: #f8fafc;
+  font-size: 1rem;
+}
+
+.mil-account-security__head p {
+  margin: 4px 0 0;
+  color: rgba(230, 241, 230, 0.72);
+  font-size: 0.84rem;
+}
+
+.mil-account-security__tabs {
+  display: flex;
+  gap: 8px;
+}
+
+.mil-account-security__tab {
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  border-radius: 999px;
+  background: rgba(212, 175, 55, 0.08);
+  color: #d1fae5;
+  padding: 7px 12px;
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.mil-account-security__tab.is-active {
+  background: linear-gradient(135deg, #d4af37, #b8960c);
+  color: #0d1f17;
+  font-weight: 700;
+}
+
+.mil-account-security__toast {
+  margin-bottom: 10px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.mil-account-security__toast--success {
+  background: rgba(34, 197, 94, 0.18);
+  border: 1px solid rgba(34, 197, 94, 0.45);
+  color: #bbf7d0;
+}
+
+.mil-account-security__toast--error {
+  background: rgba(239, 68, 68, 0.2);
+  border: 1px solid rgba(239, 68, 68, 0.45);
+  color: #fecaca;
+}
+
+.mil-account-security__form {
+  display: grid;
+  gap: 10px;
+}
+
+.mil-account-security__form--compact {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.mil-account-security__field {
+  margin: 0;
+}
+
+.mil-account-security__field--full {
+  grid-column: 1 / -1;
+}
+
+.mil-account-security__form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  color: #d1fae5;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.mil-account-security__form input {
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid rgba(212, 175, 55, 0.28);
+  background: rgba(7, 12, 9, 0.9);
+  color: #f8fafc;
+}
+
+.mil-account-security__form input:focus {
+  outline: none;
+  border-color: rgba(212, 175, 55, 0.7);
+  box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15);
+}
+
+.mil-password-field {
+  position: relative;
+}
+
+.mil-password-field input {
+  width: 100%;
+  padding-right: 42px;
+}
+
+.mil-password-field__toggle {
+  position: absolute;
+  top: 50%;
+  right: 8px;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #5f7467;
+  background: rgba(31, 122, 76, 0.1);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.mil-password-field__toggle svg {
+  width: 16px;
+  height: 16px;
+}
+
+.mil-password-field__toggle:hover {
+  color: #1f7a4c;
+  background: rgba(31, 122, 76, 0.18);
+}
+
+.mil-account-security__actions {
+  margin-top: 6px;
+}
+
+.mil-account-security__actions--compact {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.mil-account-security__table-wrap {
+  overflow-x: auto;
+  border: 1px solid rgba(212, 175, 55, 0.22);
+  border-radius: 10px;
+  max-height: 280px;
+}
+
+.mil-account-security__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.84rem;
+}
+
+.mil-account-security__table th,
+.mil-account-security__table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid rgba(212, 175, 55, 0.14);
+  text-align: left;
+}
+
+.mil-account-security__table th {
+  color: rgba(233, 255, 207, 0.72);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.mil-account-security__table td {
+  color: #d1fae5;
+  font-weight: 600;
+}
+
+.mil-account-security__table tr:last-child td {
+  border-bottom: none;
+}
+
+.mil-account-security__empty {
+  margin: 0;
+  padding: 12px;
+  border: 1px dashed rgba(212, 175, 55, 0.22);
+  border-radius: 8px;
+  color: rgba(230, 241, 230, 0.72);
+}
+
+@media (max-width: 768px) {
+  .mil-account-security__form--compact {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* White background + readable text override */
+.mil-account-security {
+  background: #ffffff !important;
+  border: 1px solid #d6e0da !important;
+}
+
+.mil-account-security__head h3,
+.mil-account-security__form label,
+.mil-account-security__table td {
+  color: #0f172a !important;
+}
+
+.mil-account-security__head p,
+.mil-account-security__table th,
+.mil-account-security__empty {
+  color: #475569 !important;
+}
+
+.mil-account-security__tab {
+  background: #f8fbf9 !important;
+  border-color: #d6e0da !important;
+  color: #0a5c36 !important;
+}
+
+.mil-account-security__tab.is-active {
+  background: #0a5c36 !important;
+  color: #ffffff !important;
+}
+
+.mil-account-security__form input,
+.mil-account-security__table-wrap {
+  background: #ffffff !important;
+  border-color: #d6e0da !important;
+  color: #0f172a !important;
+}

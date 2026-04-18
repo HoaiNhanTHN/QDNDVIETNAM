@@ -1,0 +1,294 @@
+{
+  "users": [
+    {
+      "user_id": "11111111-1111-1111-1111-111111111111",
+      "full_name": "Admin Bộ Tư Lệnh",
+      "email": "admin@mod.local",
+      "password_hash": "$2a$10$sGzd8H7.YcahYDFRGowtMutahF1FZRJZt3YUVBYpTdkezBI/fPGvW",
+      "role": "commander",
+      "unit": "Bộ Tư lệnh tác chiến",
+      "permissions": [
+        "dashboard.view",
+        "soldier.manage",
+        "equipment.manage",
+        "reports.view"
+      ]
+    },
+    {
+      "user_id": "22222222-2222-2222-2222-222222222222",
+      "full_name": "Nguyễn Quang Huy",
+      "email": "huy.operator@mod.local",
+      "password_hash": "$2a$10$sGzd8H7.YcahYDFRGowtMutahF1FZRJZt3YUVBYpTdkezBI/fPGvW",
+      "role": "operator",
+      "unit": "Tiểu đoàn 3",
+      "permissions": [
+        "dashboard.view",
+        "soldier.view",
+        "equipment.view"
+      ]
+    }
+  ],
+  "soldiers": [
+    {
+      "soldier_id": "S-1001",
+      "service_number": "QN-200001",
+      "full_name": "Nguyễn Văn An",
+      "date_of_birth": "1998-04-15",
+      "gender": "Nam",
+      "id_number": "079199800123",
+      "marital_status": "Đã kết hôn",
+      "children_count": "2",
+      "ethnicity": "Kinh",
+      "religion": "Không",
+      "nationality": "Việt Nam",
+      "rank": "Đại úy",
+      "unit": "Tiểu đoàn 3",
+      "position": "Chỉ huy trung đội",
+      "branch": "Lục quân",
+      "enlistment_date": "2017-10-01",
+      "enlistment_status": "Đang phục vụ",
+      "height_cm": 178,
+      "weight_kg": 75,
+      "blood_type": "O+",
+      "readiness_level": "A",
+      "status": "active",
+      "contact_phone": "0912345678",
+      "work_email": "an.nguyen@mod.local",
+      "emergency_contact": "Trần Thị Hoa - 0901234567",
+      "street_number": "123 Lý Thường Kiệt",
+      "ward": "Phường 7",
+      "province": "TP.HCM",
+      "address": "Quận Tân Bình",
+      "social_security_number": "XH123456789",
+      "tax_code": "TX987654321",
+      "related_documents": "HS-QL-2024-01",
+      "starting_salary": "9000000",
+      "current_salary": "12500000",
+      "bank_account": "0123456789",
+      "bank_name": "Vietcombank",
+      "skills": [
+        {
+          "name": "Chiến thuật đô thị",
+          "level": "Nâng cao"
+        }
+      ],
+      "certifications": [
+        {
+          "name": "HL Cấp 2",
+          "year": 2024
+        }
+      ],
+      "training_history": []
+    },
+    {
+      "soldier_id": "S-1002",
+      "service_number": "QN-200002",
+      "full_name": "Trần Quốc Bảo",
+      "date_of_birth": "2000-09-02",
+      "gender": "Nam",
+      "id_number": "079200000456",
+      "marital_status": "Độc thân",
+      "children_count": "0",
+      "ethnicity": "Kinh",
+      "religion": "Không",
+      "nationality": "Việt Nam",
+      "rank": "Thượng úy",
+      "unit": "Trung đoàn 24",
+      "position": "Huấn luyện viên",
+      "branch": "Lục quân",
+      "enlistment_date": "2019-06-12",
+      "enlistment_status": "Đang phục vụ",
+      "height_cm": 170,
+      "weight_kg": 68,
+      "blood_type": "A+",
+      "readiness_level": "B",
+      "status": "active",
+      "contact_phone": "0978123456",
+      "work_email": "bao.tran@mod.local",
+      "emergency_contact": "Nguyễn Thu Trang - 0981234567",
+      "street_number": "45 Trần Hưng Đạo",
+      "ward": "Phường Hòa Cường",
+      "province": "Đà Nẵng",
+      "address": "Quận Hải Châu",
+      "social_security_number": "XH223344556",
+      "tax_code": "TX112233445",
+      "related_documents": "HS-QL-2024-02",
+      "starting_salary": "8000000",
+      "current_salary": "11000000",
+      "bank_account": "0987654321",
+      "bank_name": "BIDV",
+      "skills": [
+        {
+          "name": "Bắn tỉa",
+          "level": "Khá"
+        }
+      ],
+      "certifications": [],
+      "training_history": []
+    }
+  ],
+  "equipment": [
+    {
+      "equipment_id": "EQ-9001",
+      "serial_number": "SER-202601-001",
+      "name": "Xe thiết giáp BTR-60",
+      "category": "Xe chiến đấu",
+      "group": "Tác chiến",
+      "status": "Sẵn sàng",
+      "condition_score": 86,
+      "location": "Kho Trung tâm",
+      "last_maintenance": "2025-12-12",
+      "next_maintenance_due": "2026-03-01",
+      "usage_per_week": 18,
+      "usage_hours": 780,
+      "ai_alert_level": "Thấp"
+    },
+    {
+      "equipment_id": "EQ-9002",
+      "serial_number": "SER-202601-002",
+      "name": "Radar RV-02",
+      "category": "Ra-đa",
+      "group": "Trinh sát",
+      "status": "Bảo dưỡng",
+      "condition_score": 72,
+      "location": "Trạm quan sát 2",
+      "last_maintenance": "2025-11-05",
+      "next_maintenance_due": "2026-02-10",
+      "usage_per_week": 6,
+      "usage_hours": 420,
+      "ai_alert_level": "Trung bình"
+    }
+  ],
+  "maintenanceRecords": [
+    {
+      "record_id": "MR-3001",
+      "equipment_id": "EQ-9001",
+      "maintenance_date": "2025-07-15",
+      "technician": "Tổ kỹ thuật 1",
+      "note": "Thay dầu, căn chỉnh cảm biến",
+      "actions": [
+        "Thay dầu",
+        "Hiệu chỉnh cảm biến"
+      ],
+      "next_due_date": "2025-10-15",
+      "status": "Đã hoàn tất"
+    },
+    {
+      "record_id": "MR-3002",
+      "equipment_id": "EQ-9002",
+      "maintenance_date": "2025-08-19",
+      "technician": "Tổ kỹ thuật 2",
+      "note": "Hiệu chỉnh module thu",
+      "actions": [
+        "Hiệu chỉnh anten",
+        "Vệ sinh hệ thống"
+      ],
+      "next_due_date": "2025-12-19",
+      "status": "Đã hoàn tất"
+    }
+  ],
+  "trainingSchedules": [
+    {
+      "schedule_id": "TS-2001",
+      "soldier_id": "S-1001",
+      "training_date": "2026-01-10",
+      "training_type": "Bắn súng ban ngày",
+      "location": "Trường bắn Đông Anh",
+      "status": "Đã lên lịch",
+      "result_score": 88
+    },
+    {
+      "schedule_id": "TS-2002",
+      "soldier_id": "S-1002",
+      "training_date": "2026-01-05",
+      "training_type": "Chiến thuật bộ binh",
+      "location": "Sư đoàn 312",
+      "status": "Đã lên lịch",
+      "result_score": 90
+    }
+  ],
+  "trainingPrograms": [
+    {
+      "program_id": "TP-Prime-01",
+      "title": "Tăng tốc chiến thuật đô thị",
+      "level": "Tác chiến đô thị",
+      "duration_days": 10,
+      "focus_area": "Lục quân",
+      "objectives": ["Phối hợp tổ 4 người", "Xử lý tình huống gần"],
+      "assessment_method": "Đánh giá thực địa"
+    },
+    {
+      "program_id": "TP-Prime-02",
+      "title": "Huấn luyện thể lực chuyên sâu",
+      "level": "Thể lực",
+      "duration_days": 7,
+      "focus_area": "Thể lực tổng hợp",
+      "objectives": ["Giảm mỡ", "Tăng sức bền"],
+      "assessment_method": "Kiểm tra VO2Max"
+    }
+  ],
+  "trainingAssignments": [
+    {
+      "assignment_id": "TA-Prime-01",
+      "soldier_id": "S-1001",
+      "program_id": "TP-Prime-01",
+      "status": "Đang thực hiện"
+    },
+    {
+      "assignment_id": "TA-Prime-02",
+      "soldier_id": "S-1002",
+      "program_id": "TP-Prime-02",
+      "status": "Chuẩn bị"
+    }
+  ],
+  "fitnessRecords": [
+    {
+      "record_id": "FD-4001",
+      "soldier_id": "S-1001",
+      "height_cm": 178,
+      "weight_kg": 75,
+      "training_score": 88,
+      "bmi": 23.7,
+      "level": "Tốt",
+      "readiness_tag": "Chuẩn",
+      "recommendation": "Duy trì thể lực chuyên sâu"
+    },
+    {
+      "record_id": "FD-4002",
+      "soldier_id": "S-1002",
+      "height_cm": 170,
+      "weight_kg": 68,
+      "training_score": 81,
+      "bmi": 23.5,
+      "level": "Khá",
+      "readiness_tag": "Cần cải thiện",
+      "recommendation": "Tăng bài tập cardio"
+    }
+  ],
+  "sessionLogs": [
+    {
+      "session_id": "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa",
+      "user_id": "11111111-1111-1111-1111-111111111111",
+      "role": "commander",
+      "token_fingerprint": "fp-1234567890",
+      "ip_address": "192.168.1.10",
+      "user_agent": "Mozilla/5.0",
+      "issued_at": "2026-01-25T01:00:00.000Z",
+      "expires_at": "2026-01-25T09:00:00.000Z",
+      "status": "active"
+    }
+  ],
+  "auditLogs": [
+    {
+      "audit_id": "bbbbbbbb-bbbb-bbbb-bbbb-bbbbbbbbbbbb",
+      "actor_id": "11111111-1111-1111-1111-111111111111",
+      "actor_role": "commander",
+      "action": "user.login",
+      "target": "11111111-1111-1111-1111-111111111111",
+      "detail": "Đăng nhập hệ thống",
+      "metadata": {
+        "unit": "Bộ Tư lệnh tác chiến"
+      }
+    }
+  ]
+}

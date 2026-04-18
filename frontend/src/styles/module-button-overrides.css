@@ -1,0 +1,74 @@
+/* ============================================
+   ADMIN GREEN SYSTEM OVERRIDES
+   ============================================ */
+.dashboard-shell {
+  --admin-primary: #0A5C36;
+  --admin-primary-hover: #0d6b3f;
+  --admin-primary-soft: rgba(10, 92, 54, 0.1);
+  --admin-primary-border: rgba(10, 92, 54, 0.28);
+}
+
+.dashboard-shell input:not([type="checkbox"]):not([type="radio"]),
+.dashboard-shell select,
+.dashboard-shell textarea {
+  border-color: var(--admin-primary-border) !important;
+}
+
+.dashboard-shell input:not([type="checkbox"]):not([type="radio"]):focus,
+.dashboard-shell select:focus,
+.dashboard-shell textarea:focus {
+  border-color: var(--admin-primary) !important;
+  box-shadow: 0 0 0 3px rgba(10, 92, 54, 0.16) !important;
+  outline: none !important;
+}
+
+.dashboard-shell .sm-btn--primary,
+.dashboard-shell .eqm-btn--primary,
+.dashboard-shell .trm-btn--primary,
+.dashboard-shell .rpt-btn--primary,
+.dashboard-shell .admin-btn--primary,
+.dashboard-shell .user-btn--primary,
+.dashboard-shell .sys-btn--primary,
+.dashboard-shell .settings-btn--primary,
+.dashboard-shell button[class*="btn--primary"] {
+  background: var(--admin-primary) !important;
+  border-color: var(--admin-primary) !important;
+  color: #ffffff !important;
+}
+
+.dashboard-shell .sm-btn--primary:hover,
+.dashboard-shell .eqm-btn--primary:hover,
+.dashboard-shell .trm-btn--primary:hover,
+.dashboard-shell .rpt-btn--primary:hover,
+.dashboard-shell .admin-btn--primary:hover,
+.dashboard-shell .user-btn--primary:hover,
+.dashboard-shell .sys-btn--primary:hover,
+.dashboard-shell .settings-btn--primary:hover,
+.dashboard-shell button[class*="btn--primary"]:hover {
+  background: var(--admin-primary-hover) !important;
+  border-color: var(--admin-primary-hover) !important;
+}
+
+.dashboard-shell .sm-btn--ghost,
+.dashboard-shell .eqm-btn--ghost,
+.dashboard-shell .trm-btn--ghost,
+.dashboard-shell .rpt-btn--ghost,
+.dashboard-shell .admin-btn--outline,
+.dashboard-shell .admin-btn--ghost,
+.dashboard-shell button[class*="btn--ghost"],
+.dashboard-shell button[class*="btn--outline"] {
+  color: var(--admin-primary) !important;
+  border-color: var(--admin-primary-border) !important;
+}
+
+.dashboard-shell .sm-btn--ghost:hover,
+.dashboard-shell .eqm-btn--ghost:hover,
+.dashboard-shell .trm-btn--ghost:hover,
+.dashboard-shell .rpt-btn--ghost:hover,
+.dashboard-shell .admin-btn--outline:hover,
+.dashboard-shell .admin-btn--ghost:hover,
+.dashboard-shell button[class*="btn--ghost"]:hover,
+.dashboard-shell button[class*="btn--outline"]:hover {
+  background: var(--admin-primary-soft) !important;
+  color: var(--admin-primary-hover) !important;
+}

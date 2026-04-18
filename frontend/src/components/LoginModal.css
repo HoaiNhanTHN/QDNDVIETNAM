@@ -1,0 +1,374 @@
+/* ============================================================
+   LOGIN MODAL — Split Visual Layout
+   ============================================================ */
+
+.lm-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.68);
+  backdrop-filter: blur(9px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  animation: lm-fadeIn 0.25s ease;
+}
+
+@keyframes lm-fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.lm-modal {
+  width: min(1080px, 96vw);
+  height: min(760px, 94vh);
+  border-radius: 30px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  background: #ffffff;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.5);
+  animation: lm-slideUp 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.lm-transitioning {
+  transform: scale(0.99);
+}
+
+@keyframes lm-slideUp {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.lm-modal__visual {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: #7f1d1d;
+}
+
+.lm-modal__visual-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.lm-modal__visual-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.06), rgba(0, 0, 0, 0.26));
+}
+
+.lm-modal__panel {
+  background: #ffffff;
+  height: 100%;
+  overflow: hidden;
+}
+
+.lm-modal__glass {
+  position: relative;
+  height: 100%;
+  padding: 24px 30px;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+}
+
+.lm-close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(10, 92, 54, 0.1);
+  color: #0a5c36;
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lm-close:hover {
+  background: rgba(10, 92, 54, 0.18);
+}
+
+.lm-modal__header {
+  text-align: center;
+  margin-bottom: 14px;
+}
+
+.lm-modal__logo {
+  width: 78px;
+  height: 78px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}
+
+.lm-modal__header h2 {
+  margin: 0 0 6px;
+  font-size: 2.02rem;
+  line-height: 1.12;
+  color: #0a5c36;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.lm-modal__header p {
+  margin: 0;
+  color: #565656;
+  font-size: 0.98rem;
+}
+
+.lm-toggle {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  background: #edf5f1;
+  border-radius: 999px;
+  padding: 5px;
+  margin-bottom: 14px;
+}
+
+.lm-toggle button {
+  border: none;
+  background: transparent;
+  color: #5b5250;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 10px 8px;
+  cursor: pointer;
+}
+
+.lm-toggle button.active {
+  background: linear-gradient(135deg, #0a5c36, #0f7a4a);
+  color: #fff;
+}
+
+.lm-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.lm-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lm-form label span {
+  color: #0a5c36;
+  font-weight: 700;
+  font-size: 0.88rem;
+}
+
+.lm-form input {
+  height: 50px;
+  border-radius: 14px;
+  border: 1px solid #d6e7df;
+  background: #f8fcfa;
+  padding: 0 16px;
+  font-size: 1.04rem;
+  color: #2e2e2e;
+  outline: none;
+}
+
+.lm-password-field {
+  position: relative;
+}
+
+.lm-password-field input {
+  width: 100%;
+  padding-right: 48px;
+}
+
+.lm-password-toggle {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: #0a5c36;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.lm-password-toggle:hover {
+  background: rgba(10, 92, 54, 0.1);
+}
+
+.lm-form input:focus {
+  border-color: #0a5c36;
+  box-shadow: 0 0 0 3px rgba(10, 92, 54, 0.13);
+  background: #fff;
+}
+
+.lm-message {
+  color: #b91c1c;
+  background: rgba(255, 0, 0, 0.07);
+  border: 1px solid rgba(255, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 8px 10px;
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.lm-btn {
+  border: none;
+  cursor: pointer;
+  border-radius: 14px;
+  padding: 12px 16px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.lm-btn--primary {
+  background: linear-gradient(135deg, #0a5c36, #0f7a4a);
+  color: #fff;
+}
+
+.lm-btn--primary:hover:not(:disabled) {
+  filter: brightness(1.05);
+}
+
+.lm-btn--ghost {
+  background: #eef6f2;
+  color: #0a5c36;
+}
+
+.lm-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.lm-otp-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.lm-otp-label {
+  margin: 0;
+  color: #0a5c36;
+  font-weight: 800;
+}
+
+.lm-otp-desc,
+.lm-otp-hint {
+  margin: 0;
+  color: #5b5250;
+  font-size: 0.88rem;
+}
+
+.lm-form .otp-pad {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(6, 48px);
+  justify-content: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.lm-form .otp-pad input {
+  height: 54px;
+  width: 48px;
+  padding: 0;
+  border-radius: 12px;
+  border: 1px solid #cfe0d8;
+  background: #ffffff;
+  text-align: center;
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1;
+  color: #113f2c;
+  font-variant-numeric: tabular-nums;
+}
+
+.lm-form .otp-pad input:focus {
+  border-color: #0a5c36;
+  box-shadow: 0 0 0 3px rgba(10, 92, 54, 0.15);
+}
+
+.lm-switch-link {
+  border: none;
+  background: transparent;
+  color: #0a5c36;
+  margin-top: 8px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.lm-switch-link:hover {
+  color: #ff0000;
+  text-decoration: underline;
+}
+
+.lm-form .captcha-field {
+  background: #f8fcfa;
+  border: 1px solid #d6e7df;
+  border-radius: 14px;
+  padding: 12px;
+}
+
+.lm-form .captcha-field input {
+  background: #fff;
+}
+
+.lm-form .captcha-visual {
+  display: inline-flex;
+  border-radius: 10px;
+  border: 1px dashed #aac8ba;
+  background: #f4f9f6;
+  padding: 3px;
+}
+
+.lm-form .captcha-canvas {
+  width: 176px;
+  height: 52px;
+  border-radius: 8px;
+  display: block;
+}
+
+@media (max-width: 960px) {
+  .lm-modal {
+    grid-template-columns: 1fr;
+    height: min(900px, 96vh);
+  }
+
+  .lm-modal__visual {
+    height: 36vh;
+  }
+
+  .lm-modal__glass {
+    padding: 20px;
+  }
+
+  .lm-modal__header h2 {
+    font-size: 1.56rem;
+  }
+
+  .lm-form .otp-pad {
+    grid-template-columns: repeat(6, minmax(40px, 1fr));
+  }
+
+  .lm-form .otp-pad input {
+    width: 100%;
+    height: 50px;
+    font-size: 1.2rem;
+  }
+}

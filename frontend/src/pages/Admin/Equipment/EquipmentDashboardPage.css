@@ -1,0 +1,33 @@
+@import '../../../styles/admin-theme.css';
+
+.dashboard-shell .content-shell:has(.eqm-container),
+.dashboard-shell .content-shell:has(.eqm-container--no-sidebar) {
+   background:
+      radial-gradient(circle at 92% 4%, rgba(10, 92, 54, 0.08), transparent 26%),
+      var(--adm-bg-layer, #f5f7f6);
+}
+
+.dashboard-shell .eqm-container,
+.dashboard-shell .eqm-main,
+.dashboard-shell .eqm-content {
+   background: transparent;
+}
+
+.dashboard-shell .eqm-header,
+.dashboard-shell .eqm-panel,
+.dashboard-shell .eqm-card,
+.dashboard-shell .eqm-table-container,
+.dashboard-shell .eqm-modal {
+   background: var(--adm-surface, #ffffff);
+   border: 1px solid var(--adm-border, #e5e7eb);
+   border-radius: var(--adm-radius-lg, 16px);
+   box-shadow: var(--adm-shadow-sm, 0 1px 4px rgba(17, 24, 39, 0.05));
+}
+
+.dashboard-shell .eqm-btn--primary {
+   background: var(--adm-primary, #0a5c36);
+}
+
+.dashboard-shell .eqm-btn--primary:hover {
+   background: var(--adm-primary-hover, #084a2b);
+}

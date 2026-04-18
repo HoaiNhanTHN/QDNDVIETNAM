@@ -1,0 +1,36 @@
+@import '../../../styles/admin-theme.css';
+
+.dashboard-shell .content-shell:has(.sm-container),
+.dashboard-shell .content-shell:has(.sm-container--no-sidebar) {
+   background:
+      radial-gradient(circle at 8% 0%, rgba(10, 92, 54, 0.08), transparent 26%),
+      var(--adm-bg-layer, #f5f7f6);
+}
+
+.dashboard-shell .sm-container,
+.dashboard-shell .sm-main {
+   background: transparent;
+}
+
+.dashboard-shell .sm-main__inner {
+   padding: 0 var(--adm-space-6, 24px) var(--adm-space-6, 24px);
+   gap: var(--adm-space-5, 20px);
+}
+
+.dashboard-shell .sm-panel,
+.dashboard-shell .sm-card,
+.dashboard-shell .sm-stat-card,
+.dashboard-shell .sm-modal {
+   background: var(--adm-surface, #ffffff);
+   border: 1px solid var(--adm-border, #e5e7eb);
+   border-radius: var(--adm-radius-lg, 16px);
+   box-shadow: var(--adm-shadow-sm, 0 1px 4px rgba(17, 24, 39, 0.05));
+}
+
+.dashboard-shell .sm-btn--primary {
+   background: var(--adm-primary, #0a5c36);
+}
+
+.dashboard-shell .sm-btn--primary:hover {
+   background: var(--adm-primary-hover, #084a2b);
+}

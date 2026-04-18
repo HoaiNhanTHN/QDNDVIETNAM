@@ -1,0 +1,88 @@
+{
+  "versions": [
+    {
+      "version": "v20260403084714",
+      "trained_at": "2026-04-03T08:47:14.342837",
+      "summary": {
+        "usage_model_saved": true,
+        "maintenance_model_saved": false,
+        "predictive_model_saved": true,
+        "usage_training_rows": 22,
+        "maintenance_training_rows": 15,
+        "sources": [
+          "ai-service:data",
+          "backend:db.json"
+        ]
+      },
+      "artifacts": {
+        "usage_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\usage_xgb.json",
+        "maintenance_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\maintenance_xgb.json",
+        "predictive_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\predictive_xgb.json",
+        "usage_meta": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\usage_meta.json"
+      }
+    },
+    {
+      "version": "v20260403084759",
+      "trained_at": "2026-04-03T08:47:59.177731",
+      "summary": {
+        "usage_model_saved": true,
+        "maintenance_model_saved": true,
+        "predictive_model_saved": true,
+        "usage_training_rows": 22,
+        "maintenance_training_rows": 15,
+        "sources": [
+          "ai-service:data",
+          "backend:db.json"
+        ]
+      },
+      "artifacts": {
+        "usage_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\usage_xgb.json",
+        "maintenance_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\maintenance_xgb.json",
+        "predictive_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\predictive_xgb.json",
+        "usage_meta": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\usage_meta.json"
+      }
+    },
+    {
+      "version": "v20260403085307",
+      "trained_at": "2026-04-03T08:53:07.280207",
+      "summary": {
+        "usage_model_saved": true,
+        "maintenance_model_saved": true,
+        "predictive_model_saved": true,
+        "usage_training_rows": 22,
+        "maintenance_training_rows": 15,
+        "sources": [
+          "ai-service:data",
+          "backend:db.json"
+        ]
+      },
+      "artifacts": {
+        "usage_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\usage_xgb.json",
+        "maintenance_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\maintenance_xgb.json",
+        "predictive_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\predictive_xgb.json",
+        "usage_meta": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\usage_meta.json"
+      }
+    }
+  ],
+  "latest": {
+    "version": "v20260403085307",
+    "trained_at": "2026-04-03T08:53:07.280207",
+    "summary": {
+      "usage_model_saved": true,
+      "maintenance_model_saved": true,
+      "predictive_model_saved": true,
+      "usage_training_rows": 22,
+      "maintenance_training_rows": 15,
+      "sources": [
+        "ai-service:data",
+        "backend:db.json"
+      ]
+    },
+    "artifacts": {
+      "usage_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\usage_xgb.json",
+      "maintenance_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\maintenance_xgb.json",
+      "predictive_model": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\predictive_xgb.json",
+      "usage_meta": "D:\\Trần Hoài Nhân\\Các môn học\\Khóa luận Tốt nghiệp\\Khóa Luận - Copy 3\\ai-service\\models\\usage_meta.json"
+    }
+  }
+}

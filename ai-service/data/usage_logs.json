@@ -1,0 +1,13 @@
+[
+  {"equipment_id": "EQ-001", "date": "2026-02-20", "usage_count": 12, "hours": 6, "unit_id": "D1"},
+  {"equipment_id": "EQ-001", "date": "2026-02-27", "usage_count": 15, "hours": 7, "unit_id": "D1"},
+  {"equipment_id": "EQ-001", "date": "2026-03-05", "usage_count": 16, "hours": 7.5, "unit_id": "D1"},
+  {"equipment_id": "EQ-001", "date": "2026-03-12", "usage_count": 18, "hours": 8, "unit_id": "D1"},
+  {"equipment_id": "EQ-001", "date": "2026-03-19", "usage_count": 20, "hours": 8.5, "unit_id": "D1"},
+  {"equipment_id": "EQ-001", "date": "2026-03-26", "usage_count": 22, "hours": 9.1, "unit_id": "D1"},
+  {"equipment_id": "EQ-002", "date": "2026-03-01", "usage_count": 8, "hours": 4.5, "unit_id": "D2"},
+  {"equipment_id": "EQ-002", "date": "2026-03-10", "usage_count": 9, "hours": 4.8, "unit_id": "D2"},
+  {"equipment_id": "EQ-002", "date": "2026-03-20", "usage_count": 11, "hours": 5.2, "unit_id": "D2"},
+  {"equipment_id": "EQ-003", "date": "2026-03-03", "usage_count": 5, "hours": 2.8, "unit_id": "D3"},
+  {"equipment_id": "EQ-003", "date": "2026-03-17", "usage_count": 7, "hours": 3.4, "unit_id": "D3"}
+]

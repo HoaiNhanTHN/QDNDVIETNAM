@@ -1,0 +1,53 @@
+const express = require('express');
+const aiController = require('../controllers/aiController');
+const authGuard = require('../middleware/authGuard');
+
+const router = express.Router();
+
+router.use(authGuard);
+router.get('/fitness-data', aiController.listFitness);
+router.post('/bmi/records', aiController.createBmiRecord);
+router.get('/bmi/timeline', aiController.bmiTimeline);
+router.get('/workflow/actions', aiController.listWorkflowActions);
+router.post('/workflow/actions', aiController.createWorkflowAction);
+router.post('/workflow/actions/demand-coordination', aiController.upsertDemandCoordinationActions);
+router.patch('/workflow/actions/:id', aiController.updateWorkflowAction);
+router.post('/stock/workflows', aiController.createStockWorkflow);
+router.get('/stock/workflows', aiController.listStockWorkflows);
+router.patch('/stock/workflows/:id/status', aiController.updateStockWorkflowStatus);
+router.post('/stock/recompute', aiController.recomputeStockReplacement);
+router.get('/workflow/decision-events', aiController.listDecisionEvents);
+router.post('/workflow/decision-events', aiController.createDecisionEvent);
+router.get('/workflow/decision-events/timeline', aiController.decisionTimeline);
+router.post('/maintenance/predict', aiController.maintenancePredict);
+router.post('/equipment/recommend-allocation', aiController.recommendEquipmentAllocation);
+router.get('/equipment/usage-analysis', aiController.equipmentUsageAnalysis);
+router.get('/equipment/resource-optimization', aiController.equipmentResourceOptimization);
+router.get('/maintenance/predictions', aiController.listPredictions);
+router.get('/maintenance/predictions/stats', aiController.predictionStats);
+router.patch('/maintenance/predictions/:id', aiController.updatePredictionStatus);
+router.delete('/maintenance/predictions/:id', aiController.deletePrediction);
+router.post('/usage/forecast', aiController.forecastUsage);
+router.post('/replacement/recommendation', aiController.replacementRecommendation);
+router.post('/explain', aiController.aiExplain);
+// Rule-based lightweight AI (no external service)
+router.post('/forecast', aiController.aiForecast);
+router.post('/maintenance', aiController.aiMaintenance);
+router.post('/inventory', aiController.aiInventory);
+router.post('/replacement', aiController.aiReplacement);
+router.get('/forecast', aiController.aiForecast);
+router.get('/inventory', aiController.aiInventory);
+router.get('/replacement', aiController.aiReplacement);
+router.post('/prediction-runs', aiController.createPredictionRunHistory);
+router.get('/prediction-runs', aiController.listPredictionRunHistory);
+router.delete('/prediction-runs', aiController.clearPredictionRunHistory);
+router.get('/insights/overview', aiController.overview);
+router.get('/equipment-forecast/dashboard', aiController.equipmentForecastDashboard);
+router.post('/equipment-forecast/analyze', aiController.equipmentForecastAnalyze);
+router.get('/equipment-forecast/maintenance-schedules', aiController.autoMaintenanceSchedules);
+router.post('/equipment-forecast/maintenance-schedules', aiController.createAutoMaintenanceSchedules);
+router.get('/intelligence/dashboard', aiController.intelligenceDashboard);
+router.get('/command/dashboard', aiController.commandDashboard);
+router.get('/equipment/model-dashboard', aiController.equipmentModelDashboard);
+
+module.exports = router;

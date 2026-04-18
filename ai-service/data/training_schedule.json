@@ -1,0 +1,7 @@
+[
+  {"unit_id": "D1", "date": "2026-03-25", "topic": "Bảo dưỡng định kỳ", "expected_usage": 10},
+  {"unit_id": "D1", "date": "2026-04-05", "topic": "Diễn tập", "expected_usage": 18},
+  {"unit_id": "D2", "date": "2026-03-28", "topic": "Huấn luyện thực địa", "expected_usage": 8},
+  {"unit_id": "D2", "date": "2026-04-11", "topic": "Diễn tập bắn đạn thật", "expected_usage": 12},
+  {"unit_id": "D3", "date": "2026-04-02", "topic": "Huấn luyện tác chiến đô thị", "expected_usage": 9}
+]

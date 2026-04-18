@@ -1,0 +1,87 @@
+/* Portal profile final overrides */
+.mil-profile--portal .mil-profile__identity {
+  border: 2px solid rgba(212, 175, 55, 0.72) !important;
+  box-shadow: 0 0 0 1px rgba(212, 175, 55, 0.18) !important;
+}
+
+.mil-profile--portal .mil-profile__header {
+  background: linear-gradient(135deg, #0A5C38 0%, #0e6b45 100%) !important;
+  border-color: rgba(212, 175, 55, 0.78) !important;
+}
+
+.mil-profile--portal .mil-profile__header::before {
+  background: linear-gradient(90deg, #d4af37, #f4d03f, #d4af37) !important;
+}
+
+.mil-profile--portal .mil-profile__header-badge {
+  background: rgba(212, 175, 55, 0.22) !important;
+  border-color: rgba(212, 175, 55, 0.62) !important;
+  color: #ffffff !important;
+}
+
+.mil-profile--portal .mil-account-security--standalone {
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+}
+
+
+.mil-profile--portal .mil-profile__security,
+.mil-profile--portal .mil-security__header,
+.mil-profile--portal .mil-security__devices,
+.mil-profile--portal .mil-security__control,
+.mil-profile--portal .mil-security__overview article,
+.mil-profile--portal .mil-security__devices li,
+.mil-profile--portal .mil-account-security {
+  background: #ffffff !important;
+  border-color: #d6e0da !important;
+}
+
+.mil-profile--portal .mil-security__eyebrow { color: #475569 !important; }
+
+.mil-profile--portal .mil-security__header h4,
+.mil-profile--portal .mil-security__overview strong,
+.mil-profile--portal .mil-security__control p,
+.mil-profile--portal .mil-security__devices header p,
+.mil-profile--portal .mil-security__devices li strong,
+.mil-profile--portal .mil-account-security__head h3,
+.mil-profile--portal .mil-account-security__table td,
+.mil-profile--portal .mil-account-security__form label {
+  color: #0f172a !important;
+}
+
+.mil-profile--portal .mil-security__header small,
+.mil-profile--portal .mil-security__overview span,
+.mil-profile--portal .mil-security__overview small,
+.mil-profile--portal .mil-security__control small,
+.mil-profile--portal .mil-security__devices header small,
+.mil-profile--portal .mil-security__device-info span,
+.mil-profile--portal .mil-account-security__head p,
+.mil-profile--portal .mil-account-security__table th,
+.mil-profile--portal .mil-account-security__empty {
+  color: #475569 !important;
+}
+
+.mil-profile--portal .mil-security__impact {
+  color: #733a00 !important;
+  background: rgba(255, 214, 128, 0.35) !important;
+  border-color: rgba(194, 133, 0, 0.42) !important;
+}
+
+.mil-profile--portal .mil-security__device-btn,
+.mil-profile--portal .mil-security__manage {
+  color: #0a5c36 !important;
+  background: #ffffff !important;
+  border-color: #b7cbc0 !important;
+}
+
+.mil-profile--portal .mil-account-security__tab {
+  background: #f8fbf9 !important;
+  border-color: #d6e0da !important;
+  color: #0a5c36 !important;
+}
+
+.mil-profile--portal .mil-account-security__tab.is-active {
+  background: #0a5c36 !important;
+  color: #ffffff !important;
+}

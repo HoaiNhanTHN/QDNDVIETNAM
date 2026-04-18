@@ -1,0 +1,729 @@
+﻿/* ============================================================
+   HISTORY PAGE - Redesigned Timeline (Centered, No Sidebar)
+   ============================================================ */
+.hp-page {
+  background: #ffffff;
+  color: #333;
+}
+
+/* ---- Hero Banner ---- */
+.hp-hero {
+  height: 380px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.hp-hero__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(10, 25, 5, 0.75) 0%, rgba(26, 60, 10, 0.55) 50%, rgba(10, 25, 5, 0.7) 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px 40px;
+}
+
+.hp-hero__title {
+  margin: 0 0 16px;
+  line-height: 1.25;
+}
+
+.hp-hero__title-gold {
+  font-size: 2.6rem;
+  font-weight: 900;
+  color: #f5d77a;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+  letter-spacing: 0.04em;
+}
+
+.hp-hero__subtitle {
+  margin: 0;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.85);
+  letter-spacing: 0.08em;
+  font-weight: 500;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* ---- Timeline Section (Centered) ---- */
+.hp-timeline-section {
+  background: #ffffff;
+  padding: 48px 48px;
+}
+
+.hp-timeline-heading {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1a3c0a;
+  text-align: center;
+  margin: 0 0 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.hp-timeline-heading svg {
+  width: 28px;
+  height: 28px;
+  stroke: #2d5a1e;
+  flex-shrink: 0;
+}
+
+/* ---- Timeline ---- */
+.hp-timeline {
+  position: relative;
+  padding: 20px 0;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Center vertical line */
+.hp-timeline__line {
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(180deg, #c8a84e 0%, #f5d77a 50%, #c8a84e 100%);
+  transform: translateX(-50%);
+  z-index: 1;
+  box-shadow: 0 0 12px rgba(200, 168, 78, 0.3);
+}
+
+.hp-timeline__line::before,
+.hp-timeline__line::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #c8a84e;
+  box-shadow: 0 0 16px rgba(200, 168, 78, 0.6);
+}
+
+.hp-timeline__line::before { top: 0; }
+.hp-timeline__line::after { bottom: 0; }
+
+/* Timeline item */
+.hp-timeline__item {
+  position: relative;
+  margin-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hp-timeline__item:last-child { margin-bottom: 0; }
+
+/* Year badge - centered above */
+.hp-timeline__year-badge {
+  position: relative;
+  z-index: 4;
+  margin-bottom: 8px;
+}
+
+.hp-timeline__year {
+  display: inline-block;
+  font-size: 1.6rem;
+  font-weight: 900;
+  color: #f5d77a;
+  background: linear-gradient(135deg, #1a3c0a, #2d5a1e);
+  padding: 6px 24px;
+  border-radius: 8px;
+  border: 2px solid rgba(200, 168, 78, 0.5);
+  letter-spacing: 0.04em;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.3), 0 0 12px rgba(200, 168, 78, 0.2);
+}
+
+/* Star node on center line */
+.hp-timeline__node {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  z-index: 3;
+  background: #c41e3a;
+  clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8px;
+  box-shadow: 0 0 16px rgba(196, 30, 58, 0.5);
+  filter: drop-shadow(0 2px 6px rgba(0,0,0,0.3));
+}
+
+.hp-timeline__node svg {
+  width: 22px;
+  height: 22px;
+  filter: drop-shadow(0 0 4px rgba(245, 215, 122, 0.6));
+}
+
+/* Card - positioned left or right with arrow */
+.hp-timeline__card {
+  position: relative;
+  width: 46%;
+  z-index: 2;
+}
+
+.hp-timeline__card--left {
+  align-self: flex-start;
+  margin-left: 2%;
+}
+
+.hp-timeline__card--right {
+  align-self: flex-end;
+  margin-right: 2%;
+}
+
+/* Arrow pointing to center line */
+.hp-timeline__arrow {
+  position: absolute;
+  top: 20px;
+  width: 0;
+  height: 0;
+  z-index: 5;
+}
+
+.hp-timeline__arrow--left {
+  right: -16px;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 16px solid #c8a84e;
+}
+
+.hp-timeline__arrow--right {
+  left: -16px;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-right: 16px solid #c8a84e;
+}
+
+/* Card inner - dark military with golden border */
+.hp-timeline__card-inner {
+  display: flex;
+  flex-direction: row;
+  background: #1a1a1a;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid rgba(200, 168, 78, 0.4);
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.35), 0 0 20px rgba(200, 168, 78, 0.1);
+  transition: all 0.3s ease;
+}
+
+.hp-timeline__card-inner:hover {
+  border-color: #c8a84e;
+  box-shadow: 0 10px 36px rgba(0, 0, 0, 0.45), 0 0 30px rgba(200, 168, 78, 0.2);
+  transform: translateY(-4px);
+}
+
+/* Image on left side of card */
+.hp-timeline__card-img {
+  position: relative;
+  overflow: hidden;
+  flex-shrink: 0;
+  width: 180px;
+}
+
+.hp-timeline__card-img img {
+  width: 100%;
+  height: 100%;
+  min-height: 180px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  filter: contrast(1.1) saturate(0.9);
+  transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.hp-timeline__card-inner:hover .hp-timeline__card-img img {
+  transform: scale(1.08);
+  filter: contrast(1.15) saturate(1);
+}
+
+/* Text on right side */
+.hp-timeline__card-text {
+  padding: 16px 18px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hp-timeline__card-text h3 {
+  margin: 0 0 8px;
+  font-size: 0.92rem;
+  font-weight: 800;
+  color: #f5d77a;
+  line-height: 1.35;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.hp-timeline__card-text p {
+  margin: 0 0 12px;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.6);
+  line-height: 1.6;
+}
+
+.hp-timeline__card-btn {
+  display: none;
+  padding: 5px 16px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #c8a84e;
+  background: transparent;
+  border: 1px solid rgba(200, 168, 78, 0.4);
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 0.04em;
+  transition: all 0.25s ease;
+  font-family: inherit;
+  align-self: flex-start;
+}
+
+.hp-timeline__card-btn:hover {
+  background: rgba(200, 168, 78, 0.15);
+  border-color: #c8a84e;
+  color: #f5d77a;
+  box-shadow: 0 0 12px rgba(200, 168, 78, 0.2);
+}
+
+/* ---- Sections (Traditions, Gallery) ---- */
+.hp-section {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 32px;
+}
+
+.hp-section--alt {
+  background: #ffffff;
+  max-width: 100%;
+}
+
+.hp-section--alt > * {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hp-section__title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #1a3c0a;
+  text-align: center;
+  margin: 0 0 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.hp-section__subtitle {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+  margin: 0 0 36px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hp-section__svg-icon {
+  width: 28px;
+  height: 28px;
+  stroke: #2d5a1e;
+  flex-shrink: 0;
+}
+
+/* Traditions - featured headline */
+.hp-featured-headline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.hp-featured-headline__line {
+  flex: 1;
+  height: 1px;
+  background: #d1d5db;
+}
+
+.hp-featured-headline__title {
+  margin: 0;
+  color: #10243f;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+/* Traditions - news card style */
+.hp-traditions-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.hp-traditions-head__label {
+  margin: 0;
+  color: #1f2937;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.hp-traditions-controls {
+  display: none;
+  align-items: center;
+  gap: 8px;
+}
+
+.hp-traditions-controls button {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 1px solid #fecaca;
+  background: #dc2626;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.hp-traditions-controls button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.hp-traditions-rail {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px;
+  overflow: visible;
+  padding: 2px 0 6px;
+  scroll-behavior: auto;
+  scroll-snap-type: none;
+}
+
+.hp-traditions-rail::-webkit-scrollbar {
+  display: none;
+}
+
+.hp-tradition-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid #f3f4f6;
+  box-shadow: none;
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+  scroll-snap-align: none;
+  min-width: 0;
+}
+
+.hp-tradition-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(17, 24, 39, 0.12);
+  border-color: #fecaca;
+}
+
+.hp-tradition-card__img-wrap {
+  position: relative;
+  height: 220px;
+  overflow: hidden;
+}
+
+.hp-tradition-card__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.hp-tradition-card:hover .hp-tradition-card__img {
+  transform: scale(1.06);
+}
+
+.hp-tradition-card__content {
+  padding: 10px 10px 12px;
+}
+
+.hp-tradition-card__icon {
+  display: none;
+}
+
+.hp-tradition-card__icon svg {
+  display: none;
+}
+
+.hp-tradition-card h3 {
+  margin: 0;
+  color: #1f2937;
+  font-size: 0.84rem;
+  line-height: 1.42;
+  font-weight: 700;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hp-tradition-card p {
+  margin: 8px 0 10px;
+  color: #4b5563;
+  font-size: 0.74rem;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.hp-tradition-card__btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  color: #b91c1c;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  background: #fff5f5;
+  border: 1px solid #fecaca;
+  border-radius: 999px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.hp-tradition-card__btn:hover {
+  color: #ffffff;
+  border-color: #dc2626;
+  background: #dc2626;
+}
+
+/* Quote section */
+.hp-tradition-quote {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.hp-tradition-quote blockquote {
+  background: #0a5c36;
+  border-radius: 16px;
+  padding: 36px 40px;
+  border: 2px solid rgba(255, 255, 255, 0.24);
+  box-shadow: 0 10px 26px rgba(10, 92, 54, 0.32);
+  position: relative;
+  margin: 0;
+}
+
+.hp-tradition-quote blockquote::before {
+  content: '\201C';
+  position: absolute;
+  top: 12px;
+  left: 20px;
+  font-size: 4rem;
+  color: rgba(255, 255, 255, 0.2);
+  font-family: Georgia, serif;
+  line-height: 1;
+}
+
+.hp-tradition-quote p {
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.8;
+  font-style: italic;
+  margin: 0 0 14px;
+}
+
+.hp-tradition-quote cite {
+  display: block;
+  font-size: 0.9rem;
+  color: #ecfdf5;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 0.04em;
+}
+
+/* Gallery - same interaction style as Home beautiful images */
+.hp-gallery-headline {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.hp-gallery-headline__line {
+  flex: 1;
+  height: 1px;
+  background: #d1d5db;
+}
+
+.hp-gallery-headline__title {
+  margin: 0;
+  color: #10243f;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
+  font-style: normal;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  white-space: nowrap;
+}
+
+.hp-gallery-controls {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.hp-gallery-dots {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hp-gallery-dot {
+  width: 7px;
+  height: 7px;
+  border: none;
+  border-radius: 999px;
+  background: rgba(10, 92, 54, 0.36);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.hp-gallery-dot.active {
+  width: 20px;
+  background: #ff0000;
+}
+
+.hp-gallery-nav-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hp-gallery-nav {
+  width: 32px;
+  height: 32px;
+  border-radius: 999px;
+  border: 1px solid #fecaca;
+  background: #dc2626;
+  color: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  padding: 0;
+}
+
+.hp-gallery-nav svg {
+  width: 16px;
+  height: 16px;
+}
+
+.hp-gallery-track-wrap {
+  overflow: hidden;
+  padding: 16px 0 4px;
+}
+
+.hp-gallery-track {
+  display: flex;
+  gap: 14px;
+  transition: transform 0.45s ease;
+}
+
+.hp-gallery-track img {
+  width: 260px;
+  height: 172px;
+  border-radius: 12px;
+  object-fit: cover;
+  object-position: center;
+  flex-shrink: 0;
+  border: 1px solid #f3f4f6;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.hp-gallery-track img:hover {
+  transform: translateY(-3px) scale(1.025);
+  box-shadow: 0 12px 22px rgba(17, 24, 39, 0.13);
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 1024px) {
+  .hp-gallery-track img { width: 230px; height: 152px; }
+  .hp-traditions-controls { display: inline-flex; }
+  .hp-traditions-rail {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(208px, 208px);
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+  }
+  .hp-tradition-card { scroll-snap-align: start; }
+}
+
+@media (max-width: 768px) {
+  .hp-hero { height: 280px; }
+  .hp-hero__title-gold { font-size: 1.6rem; }
+  .hp-hero__subtitle { font-size: 0.85rem; }
+  .hp-timeline-section { padding: 24px 16px; }
+  .hp-timeline__card--left,
+  .hp-timeline__card--right {
+    width: 90%;
+    align-self: center;
+  }
+  .hp-timeline__card-inner { flex-direction: column; }
+  .hp-timeline__card-img { width: 100%; height: 160px; }
+  .hp-timeline__arrow { display: none; }
+  .hp-gallery-track img { width: 210px; height: 138px; }
+  .hp-tradition-quote blockquote { padding: 24px 20px; }
+  .hp-tradition-quote p { font-size: 0.92rem; }
+  .hp-traditions-controls { display: inline-flex; }
+  .hp-traditions-rail {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(190px, 190px);
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+  }
+}
+
+@media (max-width: 1500px) {
+  .hp-traditions-controls { display: inline-flex; }
+
+  .hp-traditions-rail {
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(220px, 220px);
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scroll-snap-type: x mandatory;
+  }
+
+  .hp-tradition-card { scroll-snap-align: start; }
+}

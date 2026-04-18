@@ -1,0 +1,148 @@
+﻿/* ============================================
+   VIETNAMESE DATE PICKER â€“ ViDatePicker.css
+   ============================================ */
+.vi-dp {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+}
+
+/* â”€â”€ Input wrapper â”€â”€ */
+.vi-dp__input-wrap {
+  display: flex;
+  align-items: center;
+  position: relative;
+  cursor: pointer;
+}
+.vi-dp__input {
+  width: 100%;
+  padding: 8px 36px 8px 12px;
+  border: 1.5px solid #D1D5DB;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #1F2937;
+  background: #fff;
+  cursor: text;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.vi-dp__input:focus {
+  outline: none;
+  border-color: #4CAF50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.12);
+}
+.vi-dp__input::placeholder { color: #9CA3AF; }
+.vi-dp__input:disabled { background: #F3F4F6; cursor: not-allowed; }
+.vi-dp__icon {
+  position: absolute;
+  right: 10px;
+  width: 18px; height: 18px;
+  color: #4CAF50;
+  cursor: pointer;
+  display: flex;
+}
+.vi-dp__icon svg { width: 100%; height: 100%; }
+
+/* â”€â”€ Dropdown calendar â”€â”€ */
+.vi-dp__dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  z-index: 9999;
+  min-width: 280px;
+  background: #fff;
+  border: 1px solid #E5E7EB;
+  border-radius: 12px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15), 0 4px 12px rgba(0, 0, 0, 0.06);
+  padding: 14px;
+  animation: vidp-open 0.18s ease;
+}
+
+/* Portal-based dropdown â€” fixed position, escapes overflow */
+.vi-dp__dropdown--portal {
+  position: fixed;
+  top: auto;
+  left: auto;
+}
+@keyframes vidp-open {
+  from { opacity: 0; transform: translateY(-6px) scale(0.97); }
+  to   { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* â”€â”€ Navigation â”€â”€ */
+.vi-dp__nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.vi-dp__nav-btn {
+  width: 30px; height: 30px;
+  border: none; background: #E8F5E9;
+  color: #4CAF50;
+  border-radius: 8px; font-size: 1.2rem; font-weight: 700;
+  cursor: pointer; display: flex;
+  align-items: center; justify-content: center;
+  transition: background 0.15s;
+}
+.vi-dp__nav-btn:hover { background: #C8E6C9; }
+.vi-dp__nav-title {
+  font-size: 0.9rem; font-weight: 700;
+  color: #1F2937;
+}
+
+/* â”€â”€ Weekday headers â”€â”€ */
+.vi-dp__weekdays {
+  display: grid; grid-template-columns: repeat(7, 1fr);
+  gap: 2px; margin-bottom: 4px;
+}
+.vi-dp__wd {
+  text-align: center; font-size: 0.7rem;
+  font-weight: 700; color: #4CAF50;
+  text-transform: uppercase; padding: 4px 0;
+}
+
+/* â”€â”€ Day grid â”€â”€ */
+.vi-dp__grid {
+  display: grid; grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}
+.vi-dp__day {
+  display: flex; align-items: center; justify-content: center;
+  width: 34px; height: 34px; margin: 0 auto;
+  border: none; background: transparent;
+  border-radius: 8px; font-size: 0.82rem;
+  color: #374151; cursor: pointer;
+  transition: all 0.15s;
+}
+.vi-dp__day:hover:not(.vi-dp__day--empty):not(.vi-dp__day--selected) {
+  background: #E8F5E9; color: #4CAF50;
+}
+.vi-dp__day--empty { cursor: default; }
+.vi-dp__day--today {
+  font-weight: 700; color: #4CAF50;
+  box-shadow: inset 0 0 0 1.5px #4CAF50;
+}
+.vi-dp__day--selected {
+  background: linear-gradient(135deg, #4CAF50, #2E7D32) !important;
+  color: #fff !important; font-weight: 700;
+  box-shadow: 0 2px 8px rgba(76, 175, 80, 0.35);
+}
+
+/* â”€â”€ Footer â”€â”€ */
+.vi-dp__footer {
+  margin-top: 8px; padding-top: 8px;
+  border-top: 1px solid #F3F4F6; text-align: center;
+}
+.vi-dp__today-btn {
+  padding: 5px 16px; border: none;
+  background: #E8F5E9; color: #4CAF50;
+  border-radius: 6px; font-size: 0.78rem;
+  font-weight: 600; cursor: pointer;
+  transition: background 0.15s;
+}
+.vi-dp__today-btn:hover { background: #C8E6C9; }
+
+/* â”€â”€ Size variants â”€â”€ */
+.vi-dp--sm .vi-dp__input { padding: 5px 30px 5px 10px; font-size: 0.8rem; }
+.vi-dp--sm .vi-dp__icon { width: 15px; height: 15px; right: 8px; }
+

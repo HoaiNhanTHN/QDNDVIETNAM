@@ -1,0 +1,47 @@
+const express = require('express');
+const equipmentController = require('../controllers/equipmentController');
+const authGuard = require('../middleware/authGuard');
+const roleGuard = require('../middleware/roleGuard');
+const { ROLES } = require('../constants/roles');
+
+const router = express.Router();
+const commanderOnly = roleGuard([ROLES.ADMIN, ROLES.COMMANDER]);
+const allAuthenticated = roleGuard([ROLES.ADMIN, ROLES.COMMANDER, ROLES.OPERATOR]);
+
+router.use(authGuard);
+router.get('/', equipmentController.listEquipment);
+router.get('/summary/health', equipmentController.summarize);
+router.get('/lookups', equipmentController.getLookups);
+router.get('/manager-candidates', equipmentController.getEligibleManagers);
+router.post('/sample/bulk', allAuthenticated, equipmentController.seedBulkSampleEquipment);
+router.get('/export/csv', equipmentController.exportCsv);
+router.get('/maintenance/schedules', equipmentController.getMaintenanceSchedules);
+router.get('/maintenance/history', equipmentController.getMaintenanceHistoryList);
+router.get('/history/maintenance', equipmentController.getMaintenanceHistoryRecords);
+router.get('/history/maintenance/:historyId', equipmentController.getMaintenanceHistoryRecordDetail);
+router.delete('/history/maintenance/:historyId', allAuthenticated, equipmentController.softDeleteMaintenanceHistoryRecord);
+router.get('/history/usage', equipmentController.getUsageHistoryRecords);
+router.get('/history/usage/training', equipmentController.getTrainingUsageHistoryRecords);
+router.get('/history/usage/:historyId', equipmentController.getUsageHistoryRecordDetail);
+router.delete('/history/usage/:historyId', allAuthenticated, equipmentController.deleteUsageHistoryRecord);
+router.get('/history/movement', equipmentController.getMovementHistoryRecords);
+router.post('/movements', allAuthenticated, equipmentController.createMovementOrder);
+router.patch('/movements/:movementId/status', allAuthenticated, equipmentController.updateMovementOrderStatus);
+router.delete('/movements/:movementId', allAuthenticated, equipmentController.deleteMovementOrder);
+router.post('/maintenance/schedules', allAuthenticated, equipmentController.createMaintenanceScheduleItem);
+router.patch('/maintenance/schedules/:id/status', allAuthenticated, equipmentController.updateMaintenanceScheduleItemStatus);
+router.post('/generate-serial', allAuthenticated, equipmentController.generateSerial);
+router.post('/', allAuthenticated, equipmentController.createEquipment);
+router.get('/:equipmentId', equipmentController.getEquipment);
+router.put('/:equipmentId', allAuthenticated, equipmentController.updateEquipment);
+router.delete('/:equipmentId', commanderOnly, equipmentController.deleteEquipment);
+router.delete('/', commanderOnly, equipmentController.deleteAllEquipment);
+router.get('/:equipmentId/maintenance', equipmentController.maintenanceHistory);
+router.post('/:equipmentId/maintenance', allAuthenticated, equipmentController.recordMaintenance);
+router.get('/:equipmentId/usage', equipmentController.usageHistory);
+router.post('/:equipmentId/usage', allAuthenticated, equipmentController.addUsageHistory);
+router.get('/:equipmentId/inventory', equipmentController.getInventory);
+router.get('/:equipmentId/stock-transactions', equipmentController.listStockTransactions);
+router.post('/:equipmentId/stock-transactions', allAuthenticated, equipmentController.addStockTransaction);
+
+module.exports = router;

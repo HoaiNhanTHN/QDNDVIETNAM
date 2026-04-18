@@ -1,0 +1,216 @@
+/* Shared visual tokens for /admin pages, aligned with PortalDashboard look-and-feel. */
+
+.dashboard-shell {
+  --adm-bg: #f5f7f6;
+  --adm-bg-layer: #f5f7f6;
+  --adm-surface: #ffffff;
+  --adm-surface-soft: #f9fbfa;
+  --adm-border: #e5e7eb;
+  --adm-border-strong: #d7dde3;
+  --adm-text: #111827;
+  --adm-text-secondary: #374151;
+  --adm-text-muted: #6b7280;
+  --adm-primary: #0f6b42;
+  --adm-primary-hover: #0b5a37;
+  --adm-primary-soft: rgba(15, 107, 66, 0.12);
+  --adm-success: #16a34a;
+  --adm-warning: #d97706;
+  --adm-danger: #dc2626;
+  --adm-radius-xs: 8px;
+  --adm-radius-sm: 10px;
+  --adm-radius-md: 12px;
+  --adm-radius-lg: 16px;
+  --adm-space-2: 8px;
+  --adm-space-3: 12px;
+  --adm-space-4: 16px;
+  --adm-space-5: 20px;
+  --adm-space-6: 24px;
+  --adm-shadow-sm: 0 1px 3px rgba(17, 24, 39, 0.04);
+  --adm-shadow: 0 3px 12px rgba(17, 24, 39, 0.06);
+  --adm-shadow-lg: 0 8px 20px rgba(17, 24, 39, 0.08);
+}
+
+.dashboard-shell .content-shell,
+.dashboard-shell .main-panel,
+.dashboard-shell .command-main {
+  color: var(--adm-text);
+}
+
+.dashboard-shell .admin-portal-theme {
+  color: var(--adm-text, #111827);
+}
+
+.dashboard-shell .admin-surface,
+.dashboard-shell .ov-panel,
+.dashboard-shell .ov-stat-card,
+.dashboard-shell .ov-focus-card,
+.dashboard-shell .ov-module-strip__item,
+.dashboard-shell .ov-modal,
+.dashboard-shell .sm-card,
+.dashboard-shell .trm-card,
+.dashboard-shell .eqm-card,
+.dashboard-shell .aim-panel,
+.dashboard-shell .aim-stat-card,
+.dashboard-shell .aim-modal,
+.dashboard-shell .aim-table-container {
+  background: var(--adm-surface);
+  border: 1px solid var(--adm-border);
+  border-radius: var(--adm-radius-lg);
+  box-shadow: var(--adm-shadow-sm);
+}
+
+.dashboard-shell button,
+.dashboard-shell [role='button'],
+.dashboard-shell a,
+.dashboard-shell input,
+.dashboard-shell select,
+.dashboard-shell textarea {
+  transition: background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.dashboard-shell button:focus-visible,
+.dashboard-shell a:focus-visible,
+.dashboard-shell input:focus-visible,
+.dashboard-shell select:focus-visible,
+.dashboard-shell textarea:focus-visible {
+  outline: 2px solid var(--adm-primary);
+  outline-offset: 2px;
+}
+
+.dashboard-shell .admin-btn,
+.dashboard-shell .ov-btn,
+.dashboard-shell .aim-btn,
+.dashboard-shell .trm-btn,
+.dashboard-shell .eqm-btn,
+.dashboard-shell .sm-btn {
+  border-radius: var(--adm-radius-sm);
+}
+
+.dashboard-shell .admin-btn--primary,
+.dashboard-shell .ov-btn--primary,
+.dashboard-shell .aim-btn--primary,
+.dashboard-shell .trm-btn--primary,
+.dashboard-shell .eqm-btn--primary,
+.dashboard-shell .sm-btn--primary {
+  background: var(--adm-primary);
+  border-color: var(--adm-primary);
+  color: #ffffff;
+}
+
+.dashboard-shell .admin-btn--primary:hover,
+.dashboard-shell .ov-btn--primary:hover,
+.dashboard-shell .aim-btn--primary:hover,
+.dashboard-shell .trm-btn--primary:hover,
+.dashboard-shell .eqm-btn--primary:hover,
+.dashboard-shell .sm-btn--primary:hover {
+  background: var(--adm-primary-hover);
+  border-color: var(--adm-primary-hover);
+}
+
+.dashboard-shell .admin-input,
+.dashboard-shell .ov-input,
+.dashboard-shell .ov-textarea,
+.dashboard-shell .aim-input,
+.dashboard-shell .aim-select,
+.dashboard-shell .aim-textarea,
+.dashboard-shell .trm-input,
+.dashboard-shell .trm-select,
+.dashboard-shell .trm-textarea,
+.dashboard-shell .eqm-input,
+.dashboard-shell .eqm-select,
+.dashboard-shell .eqm-textarea,
+.dashboard-shell .sm-input,
+.dashboard-shell .sm-select,
+.dashboard-shell .sm-textarea {
+  background: var(--adm-surface);
+  border: 1px solid var(--adm-border);
+  color: var(--adm-text);
+  border-radius: var(--adm-radius-sm);
+}
+
+.dashboard-shell .admin-input:focus,
+.dashboard-shell .ov-input:focus,
+.dashboard-shell .ov-textarea:focus,
+.dashboard-shell .aim-input:focus,
+.dashboard-shell .aim-select:focus,
+.dashboard-shell .aim-textarea:focus,
+.dashboard-shell .trm-input:focus,
+.dashboard-shell .trm-select:focus,
+.dashboard-shell .trm-textarea:focus,
+.dashboard-shell .eqm-input:focus,
+.dashboard-shell .eqm-select:focus,
+.dashboard-shell .eqm-textarea:focus,
+.dashboard-shell .sm-input:focus,
+.dashboard-shell .sm-select:focus,
+.dashboard-shell .sm-textarea:focus {
+  border-color: var(--adm-primary);
+  box-shadow: 0 0 0 3px var(--adm-primary-soft);
+}
+
+.dashboard-shell .admin-table,
+.dashboard-shell .ov-table,
+.dashboard-shell .aim-table,
+.dashboard-shell .trm-table,
+.dashboard-shell .eqm-table,
+.dashboard-shell .sm-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dashboard-shell .admin-table th,
+.dashboard-shell .ov-table th,
+.dashboard-shell .aim-table th,
+.dashboard-shell .trm-table th,
+.dashboard-shell .eqm-table th,
+.dashboard-shell .sm-table th {
+  font-size: 12px;
+  color: var(--adm-text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.dashboard-shell .admin-table th,
+.dashboard-shell .admin-table td,
+.dashboard-shell .ov-table th,
+.dashboard-shell .ov-table td,
+.dashboard-shell .aim-table th,
+.dashboard-shell .aim-table td,
+.dashboard-shell .trm-table th,
+.dashboard-shell .trm-table td,
+.dashboard-shell .eqm-table th,
+.dashboard-shell .eqm-table td,
+.dashboard-shell .sm-table th,
+.dashboard-shell .sm-table td {
+  border-bottom: 1px solid var(--adm-border);
+}
+
+.dashboard-shell .admin-table tbody tr:hover,
+.dashboard-shell .ov-table tbody tr:hover,
+.dashboard-shell .aim-table tbody tr:hover,
+.dashboard-shell .trm-table tbody tr:hover,
+.dashboard-shell .eqm-table tbody tr:hover,
+.dashboard-shell .sm-table tbody tr:hover {
+  background: var(--adm-surface-soft);
+}
+
+@media (max-width: 768px) {
+  .dashboard-shell {
+    --adm-space-5: 16px;
+    --adm-space-6: 20px;
+  }
+}
+
+.dashboard-shell .admin-module-loader {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 180px;
+  width: 100%;
+  border: 1px solid var(--adm-border);
+  border-radius: var(--adm-radius-lg);
+  background: linear-gradient(135deg, #ffffff 0%, #f7faf8 100%);
+  color: var(--adm-primary);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: var(--adm-shadow-sm);
+}

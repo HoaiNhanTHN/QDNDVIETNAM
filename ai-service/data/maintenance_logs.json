@@ -1,0 +1,8 @@
+[
+  {"equipment_id": "EQ-001", "maintenance_date": "2026-01-15", "type": "full", "status_after": "ok"},
+  {"equipment_id": "EQ-001", "maintenance_date": "2026-02-05", "type": "partial", "status_after": "ok"},
+  {"equipment_id": "EQ-001", "maintenance_date": "2026-02-28", "type": "full", "status_after": "ok"},
+  {"equipment_id": "EQ-002", "maintenance_date": "2026-02-12", "type": "full", "status_after": "ok"},
+  {"equipment_id": "EQ-002", "maintenance_date": "2026-03-06", "type": "partial", "status_after": "ok"},
+  {"equipment_id": "EQ-003", "maintenance_date": "2026-02-18", "type": "partial", "status_after": "warning"}
+]
